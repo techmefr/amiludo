@@ -1,5 +1,7 @@
 import 'dart:convert';
 
+import 'package:amiludo/layers/functional/Timer/domain/entities/table_timers.dart';
+
 import 'package:amiludo/layers/functional/Game/domain/entities/game.dart';
 import 'package:amiludo/layers/functional/Templates/domain/entities/character_pack.dart';
 import 'package:amiludo/layers/technical/Appearance/appearance.dart';
@@ -24,6 +26,7 @@ class Workspace {
     ],
     this.currentId,
     this.clock = const GameClock(),
+    this.tableTimers = const TableTimers(),
     this.banks = const {},
     this.sessionClocks = const {},
     this.bankMode = false,
@@ -39,6 +42,7 @@ class Workspace {
   final List<String> playerNames, favorites;
   final String? currentId;
   final GameClock clock;
+  final TableTimers tableTimers;
   final Map<String, int> banks;
   final Map<String, ClockSnapshot> sessionClocks;
   final bool bankMode, reverse;
@@ -67,6 +71,7 @@ class Workspace {
     List<String>? favorites,
     String? currentId,
     GameClock? clock,
+    TableTimers? tableTimers,
     Map<String, int>? banks,
     Map<String, ClockSnapshot>? sessionClocks,
     bool? bankMode,
@@ -83,6 +88,7 @@ class Workspace {
     favorites: favorites ?? this.favorites,
     currentId: currentId ?? this.currentId,
     clock: clock ?? this.clock,
+    tableTimers: tableTimers ?? this.tableTimers,
     banks: banks ?? this.banks,
     sessionClocks: sessionClocks ?? this.sessionClocks,
     bankMode: bankMode ?? this.bankMode,
@@ -100,6 +106,7 @@ class Workspace {
     'favorites': favorites,
     'currentId': currentId,
     'clock': clock.toJson(),
+    if (!tableTimers.isDefault) 'tableTimers': tableTimers.toJson(),
     'banks': banks,
     'sessionClocks': sessionClocks.map((k, v) => MapEntry(k, v.toJson())),
     'bankMode': bankMode,
@@ -142,6 +149,11 @@ class Workspace {
           ClockSnapshot.fromJson(Map<String, dynamic>.from(v as Map)),
         ),
       ),
+      tableTimers: j['tableTimers'] == null
+          ? const TableTimers()
+          : TableTimers.fromJson(
+              Map<String, dynamic>.from(j['tableTimers'] as Map),
+            ),
       bankMode: j['bankMode'] as bool? ?? false,
       reverse: j['reverse'] as bool? ?? false,
     );

@@ -2384,4 +2384,81 @@ class AppLocalizationsEs extends AppLocalizations {
 
   @override
   String get randomPreviousStep => 'Sobre anterior';
+
+  @override
+  String get tableTimerMode => 'Modo';
+
+  @override
+  String get tableTimerCountdown => 'Cuenta atrás';
+
+  @override
+  String get tableTimerHourglass => 'Reloj de arena';
+
+  @override
+  String get tableTimerStopwatch => 'Cronómetro';
+
+  @override
+  String get tableTimerDuel => 'Reloj de ajedrez';
+
+  @override
+  String get tableTimerFlip => 'Girar el reloj';
+
+  @override
+  String get tableTimerFlipHint => 'Toca o desliza para girar';
+
+  @override
+  String get tableTimerSmooth => 'Redondeado';
+
+  @override
+  String get tableTimerAngular => 'Angular';
+
+  @override
+  String get tableTimerStream => 'Flujo visible';
+
+  @override
+  String get tableTimerFilling => 'Llenado simple';
+
+  @override
+  String get tableTimerLap => 'Tiempo parcial';
+
+  @override
+  String get tableTimerLaps => 'Tiempos parciales';
+
+  @override
+  String get tableTimerPlayerOne => 'Jugador 1';
+
+  @override
+  String get tableTimerPlayerTwo => 'Jugador 2';
+
+  @override
+  String get tableTimerTapToPass => 'Toca para pasar el turno';
+
+  @override
+  String get tableTimerFinished => 'Se acabó el tiempo';
+
+  @override
+  String get tableTimerWaiting => 'En espera';
+
+  @override
+  String get tableTimerReady => 'Listo para empezar';
+
+  @override
+  String get tableTimerElapsed => 'Tiempo transcurrido';
+
+  @override
+  String get tableTimerPhysicalFlip => 'Girar con el teléfono';
+
+  @override
+  String get tableTimerPhysicalHint => 'Toca, desliza o gira el teléfono';
+
+  @override
+  String get tableTimerEnableMotion => 'Activar movimiento';
+
+  @override
+  String get tableTimerMotionDenied =>
+      'Permite el acceso al movimiento en el navegador y vuelve a intentarlo.';
+
+  @override
+  String get tableTimerMotionUnavailable =>
+      'El sensor de movimiento no está disponible en este dispositivo.';
 }

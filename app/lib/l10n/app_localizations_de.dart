@@ -2389,4 +2389,82 @@ class AppLocalizationsDe extends AppLocalizations {
 
   @override
   String get randomPreviousStep => 'Vorheriges Booster';
+
+  @override
+  String get tableTimerMode => 'Modus';
+
+  @override
+  String get tableTimerCountdown => 'Countdown';
+
+  @override
+  String get tableTimerHourglass => 'Sanduhr';
+
+  @override
+  String get tableTimerStopwatch => 'Stoppuhr';
+
+  @override
+  String get tableTimerDuel => 'Schachuhr';
+
+  @override
+  String get tableTimerFlip => 'Sanduhr umdrehen';
+
+  @override
+  String get tableTimerFlipHint => 'Zum Umdrehen tippen oder wischen';
+
+  @override
+  String get tableTimerSmooth => 'Rund';
+
+  @override
+  String get tableTimerAngular => 'Eckig';
+
+  @override
+  String get tableTimerStream => 'Sichtbarer Sandstrom';
+
+  @override
+  String get tableTimerFilling => 'Einfaches Füllen';
+
+  @override
+  String get tableTimerLap => 'Zwischenzeit';
+
+  @override
+  String get tableTimerLaps => 'Zwischenzeiten';
+
+  @override
+  String get tableTimerPlayerOne => 'Spieler 1';
+
+  @override
+  String get tableTimerPlayerTwo => 'Spieler 2';
+
+  @override
+  String get tableTimerTapToPass => 'Tippen, um den Zug abzugeben';
+
+  @override
+  String get tableTimerFinished => 'Zeit abgelaufen';
+
+  @override
+  String get tableTimerWaiting => 'Warten';
+
+  @override
+  String get tableTimerReady => 'Bereit zum Start';
+
+  @override
+  String get tableTimerElapsed => 'Verstrichene Zeit';
+
+  @override
+  String get tableTimerPhysicalFlip => 'Mit dem Telefon umdrehen';
+
+  @override
+  String get tableTimerPhysicalHint =>
+      'Tippen, wischen oder das Telefon umdrehen';
+
+  @override
+  String get tableTimerEnableMotion => 'Bewegung aktivieren';
+
+  @override
+  String get tableTimerMotionDenied =>
+      'Erlaube Bewegungsdaten im Browser und versuche es erneut.';
+
+  @override
+  String get tableTimerMotionUnavailable =>
+      'Bewegungsdaten sind auf diesem Gerät nicht verfügbar.';
 }

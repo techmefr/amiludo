@@ -2389,4 +2389,82 @@ class AppLocalizationsFr extends AppLocalizations {
 
   @override
   String get randomPreviousStep => 'Booster précédent';
+
+  @override
+  String get tableTimerMode => 'Mode';
+
+  @override
+  String get tableTimerCountdown => 'Minuteur';
+
+  @override
+  String get tableTimerHourglass => 'Sablier';
+
+  @override
+  String get tableTimerStopwatch => 'Chronomètre';
+
+  @override
+  String get tableTimerDuel => 'Face à face';
+
+  @override
+  String get tableTimerFlip => 'Retourner le sablier';
+
+  @override
+  String get tableTimerFlipHint => 'Touchez ou balayez pour retourner';
+
+  @override
+  String get tableTimerSmooth => 'Arrondi';
+
+  @override
+  String get tableTimerAngular => 'Anguleux';
+
+  @override
+  String get tableTimerStream => 'Écoulement visible';
+
+  @override
+  String get tableTimerFilling => 'Remplissage simple';
+
+  @override
+  String get tableTimerLap => 'Temps intermédiaire';
+
+  @override
+  String get tableTimerLaps => 'Temps intermédiaires';
+
+  @override
+  String get tableTimerPlayerOne => 'Joueur 1';
+
+  @override
+  String get tableTimerPlayerTwo => 'Joueur 2';
+
+  @override
+  String get tableTimerTapToPass => 'Touchez pour passer la main';
+
+  @override
+  String get tableTimerFinished => 'Temps écoulé';
+
+  @override
+  String get tableTimerWaiting => 'En attente';
+
+  @override
+  String get tableTimerReady => 'Prêt à démarrer';
+
+  @override
+  String get tableTimerElapsed => 'Temps écoulé';
+
+  @override
+  String get tableTimerPhysicalFlip => 'Retourner avec le téléphone';
+
+  @override
+  String get tableTimerPhysicalHint =>
+      'Touchez, balayez ou retournez le téléphone';
+
+  @override
+  String get tableTimerEnableMotion => 'Activer les mouvements';
+
+  @override
+  String get tableTimerMotionDenied =>
+      'Autorisez l’accès aux mouvements dans votre navigateur, puis réessayez.';
+
+  @override
+  String get tableTimerMotionUnavailable =>
+      'Le capteur de mouvement n’est pas accessible sur cet appareil.';
 }

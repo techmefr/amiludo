@@ -1,4 +1,5 @@
 import 'package:get_it/get_it.dart';
+import 'package:amiludo/layers/functional/Timer/domain/use_cases/save_table_timers_use_case.dart';
 
 import 'package:amiludo/layers/functional/Account/data/gateways/account_gateway_impl.dart';
 import 'package:amiludo/layers/functional/Account/domain/gateways/account_gateway.dart';
@@ -191,6 +192,7 @@ void _registerTable() {
     ..registerFactory(() => ReverseTurnOrderUseCase(getIt()))
     ..registerFactory(() => SetResourceUseCase(getIt()))
     ..registerFactory(() => SetStatusUseCase(getIt()))
+    ..registerFactory(() => SaveTableTimersUseCase(getIt()))
     ..registerFactory(() => SetClockUseCase(getIt()))
     ..registerFactory(() => ToggleClockUseCase(getIt(), getIt()))
     ..registerFactory(() => ConfigureClockUseCase(getIt()))

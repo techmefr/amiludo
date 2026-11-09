@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="design/logo/amiludo-app-icon.svg" width="112" alt="amiLudo logo: a purple game box opening">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="design/logo/amiludo-logo-horizontal-dark.png">
+    <img src="design/logo/amiludo-logo-horizontal.png" width="360" alt="amiLudo - La boîte">
+  </picture>
 </p>
 
 <h1 align="center">amiLudo</h1>
@@ -19,7 +22,7 @@
   <img alt="Version" src="https://img.shields.io/badge/version-0.4.0--alpha-orange?style=flat-square">
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3.47-02569B?style=flat-square&logo=flutter">
   <img alt="Platforms" src="https://img.shields.io/badge/Android%20·%20iOS%20·%20Web-one%20codebase-8250df?style=flat-square">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-115-1a7f37?style=flat-square">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-203-1a7f37?style=flat-square">
   <img alt="No ads" src="https://img.shields.io/badge/ads-none-1a7f37?style=flat-square">
   <a href="LICENSE"><img alt="MIT licence" src="https://img.shields.io/badge/licence-MIT-blue?style=flat-square"></a>
 </p>
@@ -45,7 +48,7 @@ A game night often means one phone for dice, paper for scores, another phone for
 | 🧮 **Scores** | Rounds, categories, negative or decimal scores, cooperative goals, resources and statuses, undo/redo, rankings, ties, rematch |
 | 🎲 **Randomness** | Lockable multi-dice, expressions (`2d6+1`), first player by finger or name, turn order, coin, weighted wheel, token bag, secret roles |
 | 👥 **Teams** | From typed names, from the players in the room, or from **fingers on the screen** |
-| ⏱️ **Time** | Free timer, per-turn time, per-player time banks with increment, settings kept per table |
+| ⏱️ **Time** | Stopwatch with laps, animated flippable hourglass, face-to-face chess clock with increment, per-turn timers and player time banks |
 | 📚 **Game shelf** | Your games on shelves, with genres, player count, duration and linked packs |
 | ❤️ **Friends** | Liked and avoided genres, available time, refused games and games they love despite the genre |
 | 🤔 **What do we play tonight?** | Suggestions based on who is there, what they want and how much time you have |

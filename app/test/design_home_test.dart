@@ -4,7 +4,6 @@ import 'package:flutter_test/flutter_test.dart';
 
 import 'package:amiludo/dependencies.dart';
 import 'package:amiludo/layers/technical/Storage/store_database.dart';
-import 'package:amiludo/layers/technical/Theme/components/deck_tile.dart';
 import 'package:amiludo/main.dart';
 
 const sizes = [Size(390, 844), Size(1280, 720), Size(1920, 1080)];
@@ -25,7 +24,14 @@ void main() {
       await tester.pumpAndSettle();
       expect(tester.takeException(), isNull);
       expect(find.byType(FilledButton), findsOneWidget);
-      expect(find.byType(DeckTile), findsAtLeastNWidgets(4));
+      for (final label in [
+        'Mode libre',
+        'Mes compagnons par jeu',
+        'Ouvrir un salon',
+        'Rejoindre une partie',
+      ]) {
+        expect(find.widgetWithText(ActionChip, label), findsOneWidget);
+      }
       await tester.pumpWidget(const SizedBox());
       await db.close();
     });

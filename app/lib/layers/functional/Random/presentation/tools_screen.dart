@@ -3,7 +3,8 @@ import 'package:flutter_bloc/flutter_bloc.dart';
 import 'package:go_router/go_router.dart';
 
 import 'package:amiludo/layers/technical/Theme/deck_widgets.dart';
-import 'package:amiludo/layers/technical/Theme/game_art.dart';
+import 'package:amiludo/layers/technical/Theme/components/game_tool_card.dart';
+import 'package:amiludo/layers/technical/Theme/tokens/design_tokens.dart';
 import 'package:amiludo/layers/functional/Random/presentation/cubit/random_cubit.dart';
 import 'package:amiludo/layers/functional/Random/domain/entities/tool_catalog.dart';
 import 'package:amiludo/layers/technical/Locale/context_l10n.dart';
@@ -31,37 +32,14 @@ class _ToolsScreenState extends State<ToolsScreen> {
     context.push('/tools/$id');
   }
 
-  Widget toolCard(ToolDefinition t, bool favorite) => DeckPanel(
-    padding: 20,
-    color: toolSurface(context, t.id),
-    child: Column(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Row(
-          children: [
-            Expanded(child: GameArt(tool: t.id, height: 112)),
-            IconButton(
-              tooltip: context.l10n.randomFavorite,
-              onPressed: () => context.read<RandomCubit>().toggleFavorite(t.id),
-              icon: DeckIcon(
-                favorite ? Icons.star : Icons.star_outline,
-                size: 20,
-              ),
-            ),
-          ],
-        ),
-        const SizedBox(height: 20),
-        Text(t.title, style: Theme.of(context).textTheme.titleMedium),
-        const SizedBox(height: 8),
-        Text(t.subtitle),
-        const SizedBox(height: 16),
-        const Spacer(),
-        OutlinedButton(
-          onPressed: () => open(t.id),
-          child: Text(context.l10n.workspaceOpen),
-        ),
-      ],
-    ),
+  Widget toolCard(ToolDefinition tool, bool favorite) => GameToolCard(
+    kind: tool.id,
+    title: tool.title,
+    description: tool.subtitle,
+    onTap: () => open(tool.id),
+    favorite: favorite,
+    favoriteLabel: context.l10n.randomFavorite,
+    onFavorite: () => context.read<RandomCubit>().toggleFavorite(tool.id),
   );
 
   @override
@@ -72,8 +50,7 @@ class _ToolsScreenState extends State<ToolsScreen> {
       children: [
         DeckHeading(
           eyebrow: context.l10n.randomYourToolboxWithinReach,
-          title: context.l10n.randomOneToolReadyToPlay,
-          subtitle: context.l10n.randomPlayersAreSharedAcrossTools,
+          title: context.l10n.workspaceTools,
         ),
         Wrap(
           spacing: 8,
@@ -90,7 +67,8 @@ class _ToolsScreenState extends State<ToolsScreen> {
         ),
         const SizedBox(height: 24),
         ResponsiveGrid(
-          minimumWidth: 210,
+          minimumWidth: MediaQuery.sizeOf(context).width < 600 ? 155 : 250,
+          gap: Space.lg,
           children: toolDefinitions
               .where((t) => category == 'Tous' || t.category == category)
               .map((t) => toolCard(t, ws.favorites.contains(t.id)))

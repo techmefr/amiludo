@@ -1,3 +1,10 @@
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../design/logo/amiludo-logo-horizontal-dark.png">
+    <img src="../design/logo/amiludo-logo-horizontal.png" width="360" alt="amiLudo - La boîte">
+  </picture>
+</p>
+
 # Vision — un maximum d’outils, simplement
 
 Document de discussion du 2 novembre 2026. Ce catalogue décrit la cible ; les statuts précis de l’alpha sont dans APP-STATUS.md.

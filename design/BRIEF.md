@@ -25,4 +25,12 @@ Une boîte de jeu s’ouvre et un pion en jaillit : tous les outils sont dans la
 
 - Couleurs : violet #6644D6, jaune #F6C445, encre #2A1F44 pour la version monochrome.
 - Typographie : titres en Bricolage Grotesque (équivalent libre de Getai Grotesk Display), texte en Lil Grotesk.
-- Fichiers dans design/logo : symbole couleur et monochrome, icône d’application (fond violet, boîte blanche) et sa version maskable. Les icônes Android, iOS et web sont générées depuis ces SVG.
+- Fichiers dans design/logo : symbole couleur et monochrome, icône d’application (fond violet, boîte blanche) et sa version maskable. Les icônes Android, iOS et web sont générées depuis le même SVG maître par `scripts/build_brand.py`.
+
+## Construction et déclinaisons
+
+![Signature amiLudo](logo/amiludo-logo-horizontal.png)
+
+Le couvercle et le rebord de la boîte forment un tracé continu. Les deux faces sont séparées par un espace constant et le pion garde une silhouette simple. Les formes sont pleines : aucun masque, contour superposé ou filtre. Le nom est vectorisé depuis Bricolage Grotesque Bold, sous licence OFL.
+
+Les signatures pour fond clair et sombre, les versions monochromes, les icônes et leurs fichiers PNG sont décrits dans le [guide des logos](logo/README.md). La documentation et les présentations utilisent ces mêmes fichiers.

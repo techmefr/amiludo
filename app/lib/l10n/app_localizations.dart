@@ -4423,6 +4423,156 @@ abstract class AppLocalizations {
   /// In en, this message translates to:
   /// **'Previous booster'**
   String get randomPreviousStep;
+
+  /// No description provided for @tableTimerMode.
+  ///
+  /// In en, this message translates to:
+  /// **'Mode'**
+  String get tableTimerMode;
+
+  /// No description provided for @tableTimerCountdown.
+  ///
+  /// In en, this message translates to:
+  /// **'Countdown'**
+  String get tableTimerCountdown;
+
+  /// No description provided for @tableTimerHourglass.
+  ///
+  /// In en, this message translates to:
+  /// **'Hourglass'**
+  String get tableTimerHourglass;
+
+  /// No description provided for @tableTimerStopwatch.
+  ///
+  /// In en, this message translates to:
+  /// **'Stopwatch'**
+  String get tableTimerStopwatch;
+
+  /// No description provided for @tableTimerDuel.
+  ///
+  /// In en, this message translates to:
+  /// **'Chess clock'**
+  String get tableTimerDuel;
+
+  /// No description provided for @tableTimerFlip.
+  ///
+  /// In en, this message translates to:
+  /// **'Flip hourglass'**
+  String get tableTimerFlip;
+
+  /// No description provided for @tableTimerFlipHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap or swipe to flip'**
+  String get tableTimerFlipHint;
+
+  /// No description provided for @tableTimerSmooth.
+  ///
+  /// In en, this message translates to:
+  /// **'Smooth'**
+  String get tableTimerSmooth;
+
+  /// No description provided for @tableTimerAngular.
+  ///
+  /// In en, this message translates to:
+  /// **'Angular'**
+  String get tableTimerAngular;
+
+  /// No description provided for @tableTimerStream.
+  ///
+  /// In en, this message translates to:
+  /// **'Visible stream'**
+  String get tableTimerStream;
+
+  /// No description provided for @tableTimerFilling.
+  ///
+  /// In en, this message translates to:
+  /// **'Simple filling'**
+  String get tableTimerFilling;
+
+  /// No description provided for @tableTimerLap.
+  ///
+  /// In en, this message translates to:
+  /// **'Lap'**
+  String get tableTimerLap;
+
+  /// No description provided for @tableTimerLaps.
+  ///
+  /// In en, this message translates to:
+  /// **'Laps'**
+  String get tableTimerLaps;
+
+  /// No description provided for @tableTimerPlayerOne.
+  ///
+  /// In en, this message translates to:
+  /// **'Player 1'**
+  String get tableTimerPlayerOne;
+
+  /// No description provided for @tableTimerPlayerTwo.
+  ///
+  /// In en, this message translates to:
+  /// **'Player 2'**
+  String get tableTimerPlayerTwo;
+
+  /// No description provided for @tableTimerTapToPass.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap to pass the turn'**
+  String get tableTimerTapToPass;
+
+  /// No description provided for @tableTimerFinished.
+  ///
+  /// In en, this message translates to:
+  /// **'Time is up'**
+  String get tableTimerFinished;
+
+  /// No description provided for @tableTimerWaiting.
+  ///
+  /// In en, this message translates to:
+  /// **'Waiting'**
+  String get tableTimerWaiting;
+
+  /// No description provided for @tableTimerReady.
+  ///
+  /// In en, this message translates to:
+  /// **'Ready to start'**
+  String get tableTimerReady;
+
+  /// No description provided for @tableTimerElapsed.
+  ///
+  /// In en, this message translates to:
+  /// **'Elapsed time'**
+  String get tableTimerElapsed;
+
+  /// No description provided for @tableTimerPhysicalFlip.
+  ///
+  /// In en, this message translates to:
+  /// **'Flip with the phone'**
+  String get tableTimerPhysicalFlip;
+
+  /// No description provided for @tableTimerPhysicalHint.
+  ///
+  /// In en, this message translates to:
+  /// **'Tap, swipe or turn the phone upside down'**
+  String get tableTimerPhysicalHint;
+
+  /// No description provided for @tableTimerEnableMotion.
+  ///
+  /// In en, this message translates to:
+  /// **'Enable motion'**
+  String get tableTimerEnableMotion;
+
+  /// No description provided for @tableTimerMotionDenied.
+  ///
+  /// In en, this message translates to:
+  /// **'Allow motion access in your browser, then try again.'**
+  String get tableTimerMotionDenied;
+
+  /// No description provided for @tableTimerMotionUnavailable.
+  ///
+  /// In en, this message translates to:
+  /// **'Motion readings are unavailable on this device.'**
+  String get tableTimerMotionUnavailable;
 }
 
 class _AppLocalizationsDelegate

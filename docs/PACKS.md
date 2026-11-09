@@ -1,3 +1,10 @@
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../design/logo/amiludo-logo-horizontal-dark.png">
+    <img src="../design/logo/amiludo-logo-horizontal.png" width="360" alt="amiLudo - La boîte">
+  </picture>
+</p>
+
 # Packs, builders et galerie
 
 L’alpha 0.2.0 permet de construire un pack par jeu depuis Modèles → Créer un compagnon. Tous les outils s’ouvrent sur une page avec retour ; la sélection au doigt possède une surface tactile qui occupe l’espace disponible. Les confirmations courtes restent des dialogues.

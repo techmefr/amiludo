@@ -939,5 +939,30 @@
       }
     }
   },
-  "randomPreviousStep": "Previous booster"
+  "randomPreviousStep": "Previous booster",
+  "tableTimerMode": "Mode",
+  "tableTimerCountdown": "Countdown",
+  "tableTimerHourglass": "Hourglass",
+  "tableTimerStopwatch": "Stopwatch",
+  "tableTimerDuel": "Chess clock",
+  "tableTimerFlip": "Flip hourglass",
+  "tableTimerFlipHint": "Tap or swipe to flip",
+  "tableTimerSmooth": "Smooth",
+  "tableTimerAngular": "Angular",
+  "tableTimerStream": "Visible stream",
+  "tableTimerFilling": "Simple filling",
+  "tableTimerLap": "Lap",
+  "tableTimerLaps": "Laps",
+  "tableTimerPlayerOne": "Player 1",
+  "tableTimerPlayerTwo": "Player 2",
+  "tableTimerTapToPass": "Tap to pass the turn",
+  "tableTimerFinished": "Time is up",
+  "tableTimerWaiting": "Waiting",
+  "tableTimerReady": "Ready to start",
+  "tableTimerElapsed": "Elapsed time",
+  "tableTimerPhysicalFlip": "Flip with the phone",
+  "tableTimerPhysicalHint": "Tap, swipe or turn the phone upside down",
+  "tableTimerEnableMotion": "Enable motion",
+  "tableTimerMotionDenied": "Allow motion access in your browser, then try again.",
+  "tableTimerMotionUnavailable": "Motion readings are unavailable on this device."
 }

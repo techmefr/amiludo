@@ -72,10 +72,12 @@ class _HomeHeading extends StatelessWidget {
   const _HomeHeading();
   @override
   Widget build(BuildContext context) {
-    return DeckHeading(
-      eyebrow: context.l10n.workspacePlayTogetherStayInThe,
-      title: context.l10n.workspaceWhatAreWePlayingToday,
-      subtitle: context.l10n.workspaceTheRightToolsGoodCompany,
+    return Padding(
+      padding: const EdgeInsets.only(bottom: Space.lg),
+      child: Text(
+        context.l10n.workspaceWhatAreWePlayingToday,
+        style: Theme.of(context).textTheme.headlineMedium,
+      ),
     );
   }
 }

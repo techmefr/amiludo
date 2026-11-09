@@ -25,7 +25,7 @@ const toolDefinitions = [
   ToolDefinition(
     'timer',
     'Garder le tempo',
-    'Temps par tour ou réserve par joueur.',
+    'Minuteur, sablier, chronomètre et face à face.',
     'Temps',
   ),
   ToolDefinition(

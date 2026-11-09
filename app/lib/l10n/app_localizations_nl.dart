@@ -2385,4 +2385,81 @@ class AppLocalizationsNl extends AppLocalizations {
 
   @override
   String get randomPreviousStep => 'Vorige booster';
+
+  @override
+  String get tableTimerMode => 'Modus';
+
+  @override
+  String get tableTimerCountdown => 'Aftellen';
+
+  @override
+  String get tableTimerHourglass => 'Zandloper';
+
+  @override
+  String get tableTimerStopwatch => 'Stopwatch';
+
+  @override
+  String get tableTimerDuel => 'Schaakklok';
+
+  @override
+  String get tableTimerFlip => 'Zandloper omdraaien';
+
+  @override
+  String get tableTimerFlipHint => 'Tik of veeg om te draaien';
+
+  @override
+  String get tableTimerSmooth => 'Rond';
+
+  @override
+  String get tableTimerAngular => 'Hoekig';
+
+  @override
+  String get tableTimerStream => 'Zichtbare zandstroom';
+
+  @override
+  String get tableTimerFilling => 'Eenvoudig vullen';
+
+  @override
+  String get tableTimerLap => 'Rondetijd';
+
+  @override
+  String get tableTimerLaps => 'Rondetijden';
+
+  @override
+  String get tableTimerPlayerOne => 'Speler 1';
+
+  @override
+  String get tableTimerPlayerTwo => 'Speler 2';
+
+  @override
+  String get tableTimerTapToPass => 'Tik om de beurt door te geven';
+
+  @override
+  String get tableTimerFinished => 'Tijd voorbij';
+
+  @override
+  String get tableTimerWaiting => 'Wachten';
+
+  @override
+  String get tableTimerReady => 'Klaar om te starten';
+
+  @override
+  String get tableTimerElapsed => 'Verstreken tijd';
+
+  @override
+  String get tableTimerPhysicalFlip => 'Omdraaien met de telefoon';
+
+  @override
+  String get tableTimerPhysicalHint => 'Tik, veeg of draai de telefoon om';
+
+  @override
+  String get tableTimerEnableMotion => 'Beweging inschakelen';
+
+  @override
+  String get tableTimerMotionDenied =>
+      'Sta bewegingstoegang toe in je browser en probeer opnieuw.';
+
+  @override
+  String get tableTimerMotionUnavailable =>
+      'De bewegingssensor is niet beschikbaar op dit apparaat.';
 }

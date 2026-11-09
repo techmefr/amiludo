@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="design/logo/amiludo-app-icon.svg" width="112" alt="Logo amiLudo : une boîte de jeu violette qui s’ouvre">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="design/logo/amiludo-logo-horizontal-dark.png">
+    <img src="design/logo/amiludo-logo-horizontal.png" width="360" alt="amiLudo - La boîte">
+  </picture>
 </p>
 
 <h1 align="center">amiLudo</h1>
@@ -19,7 +22,7 @@
   <img alt="Version" src="https://img.shields.io/badge/version-0.4.0--alpha-orange?style=flat-square">
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3.47-02569B?style=flat-square&logo=flutter">
   <img alt="Plateformes" src="https://img.shields.io/badge/Android%20·%20iOS%20·%20Web-un%20seul%20code-8250df?style=flat-square">
-  <img alt="Tests" src="https://img.shields.io/badge/tests-115-1a7f37?style=flat-square">
+  <img alt="Tests" src="https://img.shields.io/badge/tests-203-1a7f37?style=flat-square">
   <img alt="Sans pub" src="https://img.shields.io/badge/publicité-aucune-1a7f37?style=flat-square">
   <a href="LICENSE"><img alt="Licence MIT" src="https://img.shields.io/badge/licence-MIT-blue?style=flat-square"></a>
 </p>
@@ -54,7 +57,7 @@ Une soirée jeux, c’est souvent un téléphone pour les dés, un papier pour l
 | 🧮 **Scores** | Manches, catégories, scores négatifs ou décimaux, objectifs coopératifs, ressources et statuts, annuler et rétablir, classement, égalités, revanche |
 | 🎲 **Hasard** | Dés multiples verrouillables, expressions (`2d6+1`), qui commence (au doigt ou par nom), ordre du tour, pièce, roue pondérée, sac de jetons, rôles secrets |
 | 👥 **Équipes** | À partir des noms saisis, des joueurs du salon ou des **doigts posés sur l’écran** |
-| ⏱️ **Temps** | Chrono libre, temps par tour, réserve par joueur avec incrément, réglages gardés par table |
+| ⏱️ **Temps** | Chronomètre avec temps intermédiaires, sablier animé retournable, horloge face à face avec incrément, temps par tour et réserve par joueur |
 | 📚 **Ludothèque** | Vos jeux rangés sur des étagères, avec genres, nombre de joueurs, durée et packs liés |
 | ❤️ **Amis** | Genres aimés ou évités, temps disponible, jeux refusés ou adorés malgré le genre |
 | 🤔 **On joue à quoi ce soir ?** | Suggestions selon les amis présents, leurs envies et le temps dont vous disposez |

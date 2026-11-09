@@ -1,3 +1,10 @@
+<p align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="../design/logo/amiludo-logo-horizontal-dark.png">
+    <img src="../design/logo/amiludo-logo-horizontal.png" width="360" alt="amiLudo - La boîte">
+  </picture>
+</p>
+
 # Application — état réel
 
 Alpha **0.4.0**. Nom : amiLudo. Le code Flutter est dans `app/`, l’application web est publiée sous `/app/`, et les anciennes maquettes restent à la racine du site.
@@ -7,7 +14,8 @@ Alpha **0.4.0**. Nom : amiLudo. Le code Flutter est dans `app/`, l’application
 - **Partie** :
   - scores locaux, manches, catégories, objectifs ;
   - journal annulable, ressources et statuts, notes ;
-  - horloges par table, outils de hasard, équipes par noms, joueurs du salon ou doigts.
+  - horloges par table, outils de hasard, équipes par noms, joueurs du salon ou doigts ;
+  - outil Temps en plein écran : minuteur, chronomètre avec temps intermédiaires, sablier retournable au toucher, au balayage ou par retournement physique sur Android/iOS et dans les navigateurs compatibles (formes arrondie/anguleuse, écoulement visible ou remplissage simple), horloge face à face avec incrément. Le sablier conserve la quantité de sable lors du retournement. Le capteur est désactivable, filtré contre les secousses et arrêté hors de l’écran actif. Dans le navigateur, le bouton « Activer les mouvements » demande l’autorisation lorsqu’elle est requise ; les lectures absentes ou refusées sont signalées, et le geste tactile reste disponible. Les modes et leur état sont sauvegardés localement.
 - **Personnalisation** : thèmes et profils, builders de packs (dés, rôles, calculs déclaratifs, personnages par listes ou boosters) et galerie installable. Voir [PACKS.md](PACKS.md).
 - **Ludothèque et amis** :
   - étagères de jeux, profils d’amis avec goûts, temps disponible et avis par jeu ;
@@ -42,7 +50,7 @@ Sans ces variables, l’app reste entièrement locale. Le salon Wi‑Fi n’exis
 
 ## Vérifications
 
-- **Tests** : 115 tests Flutter.
+- **Tests** : 203 tests Flutter, plus 6 tests navigateur pour les mouvements physiques, les autorisations, le refus et l’absence de capteur. Ces derniers se lancent avec `flutter test --platform chrome test/browser_motion_test.dart` depuis `app/`.
   - Partie, hasard et données : scores, imports, stockage, temps, tirages, profils, packs, ludothèque, amis, suggestions, souvenirs, partage QR.
   - Salons : protocole, puis vrais sockets en boucle locale.
   - Soirées, comptes, gestion des comptes et liens.

@@ -1,3 +1,4 @@
+import 'package:amiludo/layers/functional/Timer/presentation/cubit/table_timers_cubit.dart';
 import 'package:flutter/material.dart';
 import 'package:amiludo/l10n/app_localizations.dart';
 import 'package:amiludo/layers/technical/Locale/supported_languages.dart';
@@ -65,6 +66,9 @@ List<BlocProvider> _tableProviders() => [
       getIt(),
       getIt(),
     ),
+  ),
+  BlocProvider<TableTimersCubit>(
+    create: (_) => TableTimersCubit(getIt(), getIt(), getIt(), getIt()),
   ),
   BlocProvider<TimerCubit>(
     create: (_) =>

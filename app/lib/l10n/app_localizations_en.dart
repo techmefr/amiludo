@@ -2367,4 +2367,82 @@ class AppLocalizationsEn extends AppLocalizations {
 
   @override
   String get randomPreviousStep => 'Previous booster';
+
+  @override
+  String get tableTimerMode => 'Mode';
+
+  @override
+  String get tableTimerCountdown => 'Countdown';
+
+  @override
+  String get tableTimerHourglass => 'Hourglass';
+
+  @override
+  String get tableTimerStopwatch => 'Stopwatch';
+
+  @override
+  String get tableTimerDuel => 'Chess clock';
+
+  @override
+  String get tableTimerFlip => 'Flip hourglass';
+
+  @override
+  String get tableTimerFlipHint => 'Tap or swipe to flip';
+
+  @override
+  String get tableTimerSmooth => 'Smooth';
+
+  @override
+  String get tableTimerAngular => 'Angular';
+
+  @override
+  String get tableTimerStream => 'Visible stream';
+
+  @override
+  String get tableTimerFilling => 'Simple filling';
+
+  @override
+  String get tableTimerLap => 'Lap';
+
+  @override
+  String get tableTimerLaps => 'Laps';
+
+  @override
+  String get tableTimerPlayerOne => 'Player 1';
+
+  @override
+  String get tableTimerPlayerTwo => 'Player 2';
+
+  @override
+  String get tableTimerTapToPass => 'Tap to pass the turn';
+
+  @override
+  String get tableTimerFinished => 'Time is up';
+
+  @override
+  String get tableTimerWaiting => 'Waiting';
+
+  @override
+  String get tableTimerReady => 'Ready to start';
+
+  @override
+  String get tableTimerElapsed => 'Elapsed time';
+
+  @override
+  String get tableTimerPhysicalFlip => 'Flip with the phone';
+
+  @override
+  String get tableTimerPhysicalHint =>
+      'Tap, swipe or turn the phone upside down';
+
+  @override
+  String get tableTimerEnableMotion => 'Enable motion';
+
+  @override
+  String get tableTimerMotionDenied =>
+      'Allow motion access in your browser, then try again.';
+
+  @override
+  String get tableTimerMotionUnavailable =>
+      'Motion readings are unavailable on this device.';
 }

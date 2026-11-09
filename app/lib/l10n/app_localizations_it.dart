@@ -2386,4 +2386,81 @@ class AppLocalizationsIt extends AppLocalizations {
 
   @override
   String get randomPreviousStep => 'Bustina precedente';
+
+  @override
+  String get tableTimerMode => 'Modalità';
+
+  @override
+  String get tableTimerCountdown => 'Conto alla rovescia';
+
+  @override
+  String get tableTimerHourglass => 'Clessidra';
+
+  @override
+  String get tableTimerStopwatch => 'Cronometro';
+
+  @override
+  String get tableTimerDuel => 'Orologio da scacchi';
+
+  @override
+  String get tableTimerFlip => 'Capovolgi la clessidra';
+
+  @override
+  String get tableTimerFlipHint => 'Tocca o scorri per capovolgere';
+
+  @override
+  String get tableTimerSmooth => 'Arrotondato';
+
+  @override
+  String get tableTimerAngular => 'Angolare';
+
+  @override
+  String get tableTimerStream => 'Flusso visibile';
+
+  @override
+  String get tableTimerFilling => 'Riempimento semplice';
+
+  @override
+  String get tableTimerLap => 'Intertempo';
+
+  @override
+  String get tableTimerLaps => 'Intertempi';
+
+  @override
+  String get tableTimerPlayerOne => 'Giocatore 1';
+
+  @override
+  String get tableTimerPlayerTwo => 'Giocatore 2';
+
+  @override
+  String get tableTimerTapToPass => 'Tocca per passare il turno';
+
+  @override
+  String get tableTimerFinished => 'Tempo scaduto';
+
+  @override
+  String get tableTimerWaiting => 'In attesa';
+
+  @override
+  String get tableTimerReady => 'Pronto per iniziare';
+
+  @override
+  String get tableTimerElapsed => 'Tempo trascorso';
+
+  @override
+  String get tableTimerPhysicalFlip => 'Capovolgi con il telefono';
+
+  @override
+  String get tableTimerPhysicalHint => 'Tocca, scorri o capovolgi il telefono';
+
+  @override
+  String get tableTimerEnableMotion => 'Attiva movimento';
+
+  @override
+  String get tableTimerMotionDenied =>
+      'Consenti l’accesso al movimento nel browser e riprova.';
+
+  @override
+  String get tableTimerMotionUnavailable =>
+      'Il sensore di movimento non è disponibile su questo dispositivo.';
 }

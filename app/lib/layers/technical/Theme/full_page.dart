@@ -9,18 +9,21 @@ class FullPage extends StatelessWidget {
     this.fallback = '/tools',
     this.scroll = true,
     this.actions = const [],
+    this.maxWidth = 760,
+    this.fillHeight = false,
   });
   final String title, fallback;
   final Widget child;
-  final bool scroll;
+  final bool scroll, fillHeight;
+  final double maxWidth;
   final List<Widget> actions;
   @override
   Widget build(BuildContext context) => Scaffold(
     appBar: AppBar(
       leading: BackButton(
         onPressed: () {
-          if (Navigator.of(context).canPop()) {
-            Navigator.of(context).pop();
+          if (context.canPop()) {
+            context.pop();
           } else {
             context.go(fallback);
           }
@@ -31,13 +34,23 @@ class FullPage extends StatelessWidget {
     ),
     body: SafeArea(
       child: scroll
-          ? SingleChildScrollView(
-              padding: const EdgeInsets.all(20),
-              child: Align(
-                alignment: Alignment.topCenter,
-                child: ConstrainedBox(
-                  constraints: const BoxConstraints(maxWidth: 760),
-                  child: SizedBox(width: double.infinity, child: child),
+          ? LayoutBuilder(
+              builder: (context, constraints) => SingleChildScrollView(
+                padding: const EdgeInsets.all(20),
+                child: Align(
+                  alignment: Alignment.topCenter,
+                  child: ConstrainedBox(
+                    constraints: BoxConstraints(
+                      maxWidth: maxWidth,
+                      minHeight: fillHeight
+                          ? (constraints.maxHeight - 40).clamp(
+                              0,
+                              double.infinity,
+                            )
+                          : 0,
+                    ),
+                    child: SizedBox(width: double.infinity, child: child),
+                  ),
                 ),
               ),
             )

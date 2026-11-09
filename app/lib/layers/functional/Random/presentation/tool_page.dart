@@ -160,15 +160,13 @@ class _ToolPageState extends State<ToolPage> {
         : packs.where((p) => p.id == selected).firstOrNull;
     final choose = ['dice', 'roles', 'character'].contains(widget.id);
     final child = toolFor(ws, current, names);
-    if (widget.id == 'picker') {
-      return FullPage(
-        title: title,
-        scroll: false,
-        child: Padding(padding: const EdgeInsets.all(16), child: child),
-      );
+    if (widget.id == 'picker' || widget.id == 'timer') {
+      return FullPage(title: title, scroll: false, child: child);
     }
     return FullPage(
       title: title,
+      maxWidth: double.infinity,
+      fillHeight: true,
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [if (choose) ...packChooser(current, packs), child],
